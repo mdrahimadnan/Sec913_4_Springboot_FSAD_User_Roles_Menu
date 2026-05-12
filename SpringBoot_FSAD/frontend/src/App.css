@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ── Reset ───────────────────────────────────────────── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Root ────────────────────────────────────────────── */
+.app {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.app::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/bg2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: scaleX(-1); /* Flipped horizontally as requested */
+    z-index: -2;
+}
+
+.app::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ── Card ────────────────────────────────────────────── */
+.container {
+    position: relative;
+    z-index: 1;
+    width: 420px;
+    max-width: 92vw;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* ── Header ──────────────────────────────────────────── */
+.container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 26px 32px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.container-header label {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffffff;
+    display: block;
+    cursor: default;
+}
+
+.container-header img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 4px rgba(255,255,255,0.4));
+}
+
+/* ── Body ────────────────────────────────────────────── */
+.container-content {
+    padding: 8px 32px 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* field labels */
+.container-content > label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 18px;
+    margin-bottom: 6px;
+    cursor: default;
+}
+
+/* switch-window label at the bottom */
+.container-content > label:last-child {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-transform: none;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.container-content > label:last-child span {
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: underline;
+}
+
+/* ── Input group ─────────────────────────────────────── */
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-group img {
+    position: absolute;
+    left: 14px;
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    opacity: 0.8;
+    filter: invert(100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px 14px 12px 42px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+    appearance: none;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.input-group input.error,
+.input-group select.error {
+    border-color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.2);
+}
+
+.input-group select option {
+    background: #222;
+    color: #fff;
+}
+
+/* ── Forgot password ─────────────────────────────────── */
+.container-content p {
+    text-align: right;
+    margin-top: 10px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Poppins', sans-serif;
+}
+
+.container-content p span {
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.container-content p span:hover {
+    text-decoration: underline;
+}
+
+/* ── Button ──────────────────────────────────────────── */
+.container-content button {
+    margin-top: 24px;
+    width: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.container-content button:hover {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.container-content button:active {
+    transform: scale(0.98);
+}
+
+/* ── Footer ──────────────────────────────────────────── */
+.container-footer {
+    padding: 16px 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Poppins', sans-serif;
+}

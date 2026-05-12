@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.roles-page {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* scrollbar */
+.roles-page::-webkit-scrollbar { width: 6px; }
+.roles-page::-webkit-scrollbar-track { background: transparent; }
+.roles-page::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.3); border-radius: 4px; }
+
+/* ── Section card ─────────────────────────────────── */
+.rm-section {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 30px 34px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* ── Section label ───────────────────────────────── */
+.rm-section-label {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+}
+
+/* ── Row ─────────────────────────────────────────── */
+.rm-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ── Inputs ──────────────────────────────────────── */
+.rm-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.rm-input-sm {
+    flex: 0 0 120px;
+    min-width: 120px;
+}
+
+.rm-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
+}
+
+.rm-input:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Select ──────────────────────────────────────── */
+.rm-select {
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    appearance: none;
+    cursor: pointer;
+    min-width: 240px;
+    transition: all 0.3s ease;
+}
+
+.rm-select:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.rm-select option {
+    background: #222;
+    color: #ffffff;
+}
+
+/* ── Button ──────────────────────────────────────── */
+.rm-btn {
+    padding: 14px 28px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.rm-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.rm-btn:active {
+    transform: scale(0.97);
+}
+
+.rm-btn-sm {
+    padding: 6px 14px;
+    font-size: 11px;
+    background: rgba(255, 107, 107, 0.15);
+    border-color: rgba(255, 107, 107, 0.4);
+    color: #ffbaba;
+}
+
+.rm-btn-sm:hover {
+    background: rgba(255, 107, 107, 0.3);
+    border-color: rgba(255, 107, 107, 0.8);
+    color: #ffffff;
+}
+
+.rm-btn-save {
+    margin-top: 24px;
+}
+
+/* ── Chips (existing roles / menus) ──────────────── */
+.rm-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.rm-chip {
+    padding: 8px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 24px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+    transition: all 0.3s;
+}
+
+.rm-chip:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Checklist ───────────────────────────────────── */
+.rm-checklist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 30px;
+    margin-top: 24px;
+}
+
+.rm-check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.9);
+    transition: color 0.3s;
+    user-select: none;
+}
+
+.rm-check-item:hover {
+    color: #ffffff;
+}
+
+.rm-check-item input[type='checkbox'] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+    background: rgba(255,255,255,0.1);
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.rm-check-item input[type='checkbox']:checked {
+    background: #ffffff;
+    border-color: #ffffff;
+}
+
+.rm-check-item input[type='checkbox']:checked::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: 2px solid #000;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+}
+
+/* ── Feedback message ────────────────────────────── */
+.rm-msg {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+/* ── Database Table ───────────────────────────────── */
+.rm-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 28px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.rm-table thead tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.rm-table th {
+    text-align: left;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.rm-table td {
+    padding: 14px 18px;
+    color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rm-table tbody tr {
+    transition: background 0.3s;
+}
+
+.rm-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.rm-table tbody tr:hover td {
+    color: #ffffff;
+}

@@ -1,0 +1,35 @@
+:root {
+  --primary-color: #ffffff;
+  --secondary-color: #f0f0f0;
+  --text-dark: #ffffff;
+  --primary-blue: #01559C;
+  --primary-green: #438B2A;
+  --text-gray: rgba(255,255,255,0.7);
+  --accent-gray: rgba(255,255,255,0.4);
+  --background: transparent;
+  --border-gray: rgba(255,255,255,0.2);
+  --error-background: rgba(255, 107, 107, 0.2);
+  --border-color: rgba(255,255,255,0.3);
+  --background-secondary: rgba(255,255,255,0.1);
+}
+html, body, #root{ 
+  margin:0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10pt;
+  color: #ffffff;
+}
+:focus{
+  outline: 1px solid var(--secondary-color);
+}
+.progress{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  z-index: 999;
+  background: url("/loading.gif") no-repeat center center rgba(0,0,0,0.6);
+  background-size: 50px 50px;
+}

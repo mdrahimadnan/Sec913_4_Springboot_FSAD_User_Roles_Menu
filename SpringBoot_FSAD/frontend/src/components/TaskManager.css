@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.tm-page {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* scrollbar */
+.tm-page::-webkit-scrollbar { width: 6px; }
+.tm-page::-webkit-scrollbar-track { background: transparent; }
+.tm-page::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.3); border-radius: 4px; }
+
+/* ── Section card ─────────────────────────────────── */
+.tm-section {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 30px 34px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* ── Section label ───────────────────────────────── */
+.tm-section-label {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+}
+
+/* ── Row ─────────────────────────────────────────── */
+.tm-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ── Inputs ──────────────────────────────────────── */
+.tm-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.tm-input-sm {
+    flex: 0 0 120px;
+    min-width: 120px;
+}
+
+.tm-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
+}
+
+.tm-input:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Select ──────────────────────────────────────── */
+.tm-select {
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    appearance: none;
+    cursor: pointer;
+    min-width: 200px;
+    transition: all 0.3s ease;
+}
+
+.tm-select:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.tm-select option {
+    background: #222;
+    color: #ffffff;
+}
+
+/* ── Button ──────────────────────────────────────── */
+.tm-btn {
+    padding: 14px 28px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.tm-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.tm-btn:active {
+    transform: scale(0.97);
+}
+
+.tm-btn-sm {
+    padding: 6px 14px;
+    font-size: 11px;
+    background: rgba(255, 107, 107, 0.15);
+    border-color: rgba(255, 107, 107, 0.4);
+    color: #ffbaba;
+}
+
+.tm-btn-sm:hover {
+    background: rgba(255, 107, 107, 0.3);
+    border-color: rgba(255, 107, 107, 0.8);
+    color: #ffffff;
+}
+
+.tm-btn-page {
+    padding: 8px 16px;
+}
+
+/* ── Pagination ──────────────────────────────────── */
+.tm-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: #fff;
+    font-size: 14px;
+}
+
+/* ── Feedback message ────────────────────────────── */
+.tm-msg {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+/* ── Database Table ───────────────────────────────── */
+.tm-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 28px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tm-table thead tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.tm-table th {
+    text-align: left;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.tm-table td {
+    padding: 14px 18px;
+    color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tm-table tbody tr {
+    transition: background 0.3s;
+}
+
+.tm-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.tm-table tbody tr:hover td {
+    color: #ffffff;
+}
+
+/* ── Status Badges ───────────────────────────────── */
+.tm-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.tm-badge-pending {
+    background-color: rgba(255, 193, 7, 0.3);
+    border: 1px solid rgba(255, 193, 7, 0.8);
+}
+
+.tm-badge-inprogress {
+    background-color: rgba(33, 150, 243, 0.3);
+    border: 1px solid rgba(33, 150, 243, 0.8);
+}
+
+.tm-badge-completed {
+    background-color: rgba(76, 175, 80, 0.3);
+    border: 1px solid rgba(76, 175, 80, 0.8);
+}

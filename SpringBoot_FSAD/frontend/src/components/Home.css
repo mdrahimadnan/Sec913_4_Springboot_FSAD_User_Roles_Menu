@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ── Root ────────────────────────────────────────────── */
+.home {
+    margin: 0;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 64px 1fr 30px;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: scaleX(-1); /* Flipped horizontally */
+    z-index: -2;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.home::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ── Header ──────────────────────────────────────────── */
+.home .home-header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.home .home-header img {
+    width: 110px;
+    height: 42px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 4px rgba(255,255,255,0.3));
+}
+
+.home .home-header .info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.home .home-header .info img {
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 6px;
+    filter: invert(100%);
+    transition: all 0.3s ease;
+}
+
+.home .home-header .info img:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* ── Workspace ───────────────────────────────────────── */
+.home .home-workspace {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    overflow: hidden;
+}
+
+/* ── Sidebar ─────────────────────────────────────────── */
+.home .home-workspace .home-menus {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px 0;
+}
+
+/* scrollbar */
+.home .home-workspace .home-menus::-webkit-scrollbar {
+    width: 6px;
+}
+.home .home-workspace .home-menus::-webkit-scrollbar-track {
+    background: transparent;
+}
+.home .home-workspace .home-menus::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+}
+
+.home .home-workspace .home-menus ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.home .home-workspace .home-menus ul li {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 24px;
+    margin: 6px 12px;
+    border-radius: 8px;
+    border-left: 4px solid transparent;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.home .home-workspace .home-menus ul li:hover {
+    border-left: 4px solid #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.home .home-workspace .home-menus ul li.active {
+    border-left: 4px solid #ffffff;
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.home .home-workspace .home-menus ul li img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    filter: invert(100%);
+    opacity: 0.7;
+    flex-shrink: 0;
+    transition: opacity 0.3s;
+}
+
+.home .home-workspace .home-menus ul li:hover img,
+.home .home-workspace .home-menus ul li.active img {
+    opacity: 1;
+}
+
+/* ── Content area ────────────────────────────────────── */
+.home .home-workspace .home-content {
+    background: transparent;
+    overflow: auto;
+    padding: 32px 40px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* ── Footer ──────────────────────────────────────────── */
+.home .home-footer {
+    position: relative;
+    z-index: 10;
+    font-size: 12px;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.6);
+}
